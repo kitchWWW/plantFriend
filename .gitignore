@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Native build artifacts
+plantfriend-mobile/ios/App/Pods/
+plantfriend-mobile/android/.gradle/
+plantfriend-mobile/android/app/build/
+plantfriend-mobile/android/build/
+plantfriend-mobile/android/.idea/
+plantfriend-mobile/android/local.properties
+
+# Raw exports / source assets
+zexports/
+
+# OS files
+.DS_Store
+._*
+*.swp

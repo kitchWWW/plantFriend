@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Plant Friend</string>
+    <string name="title_activity_main">Plant Friend</string>
+    <string name="package_name">com.plantfriend.app</string>
+    <string name="custom_url_scheme">com.plantfriend.app</string>
+</resources>
